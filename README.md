@@ -141,7 +141,7 @@ Built with
 ---
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=00C896&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=Tharindi2004&label=Profile%20Views&color=00C896&style=for-the-badge" />
 </p>
 
 <p align="center">
